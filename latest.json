@@ -1,0 +1,30 @@
+{
+  "build": 12,
+  "version": "1.4.12",
+  "notes": [
+    "Pembaruan langsung dari aplikasi.",
+    "Target khatam, pengingat harian, dan murottal offline."
+  ],
+  "files": {
+    "android-arm64": {
+      "name": "Quriva-Android.apk",
+      "size": 28941191,
+      "sha256": "5dc0c50a6009e836862657414dd05e6a069ef69fbdab1e2393568a8cbf6d58dd"
+    },
+    "android-arm": {
+      "name": "Quriva-Android-HP-lama.apk",
+      "size": 27633375,
+      "sha256": "2b1269ab6083e9fa9ee475048044576320d0c86103f87333679aed161faa135b"
+    },
+    "macos": {
+      "name": "Quriva-Mac.dmg",
+      "size": 58914187,
+      "sha256": "4d4ced2d674ee43ac170ea3f727ff6479787e64d705c7ce2322b5126c5d7c8d9"
+    },
+    "windows": {
+      "name": "Quriva-Windows-Setup.exe",
+      "size": 22066575,
+      "sha256": "df2bdfb233725b08ce5c662678baba741d1b0e535c45409ab2cf80ccdab4e0b2"
+    }
+  }
+}
