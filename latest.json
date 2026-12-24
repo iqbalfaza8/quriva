@@ -1,30 +1,30 @@
 {
-  "build": 12,
-  "version": "1.4.12",
+  "build": 14,
+  "version": "1.4.14",
   "notes": [
-    "Pembaruan langsung dari aplikasi.",
-    "Target khatam, pengingat harian, dan murottal offline."
+    "Kartu Lanjutkan membaca melebar menjadi halaman baca.",
+    "Garis kemajuan surah, geser untuk menghapus penanda, dan getaran halus."
   ],
   "files": {
     "android-arm64": {
       "name": "Quriva-Android.apk",
-      "size": 28941191,
-      "sha256": "5dc0c50a6009e836862657414dd05e6a069ef69fbdab1e2393568a8cbf6d58dd"
+      "size": 28962191,
+      "sha256": "20db30b074ae5a7de0bd20e57546e05171911d05178661302e4c131cd422dabe"
     },
     "android-arm": {
       "name": "Quriva-Android-HP-lama.apk",
-      "size": 27633375,
-      "sha256": "2b1269ab6083e9fa9ee475048044576320d0c86103f87333679aed161faa135b"
+      "size": 27649563,
+      "sha256": "f8d66a5838163e38d3835e240964bce125db0003c2799ebcd402da77764f5da2"
     },
     "macos": {
       "name": "Quriva-Mac.dmg",
-      "size": 58914187,
-      "sha256": "4d4ced2d674ee43ac170ea3f727ff6479787e64d705c7ce2322b5126c5d7c8d9"
+      "size": 58940586,
+      "sha256": "dbb7f63206188415bc95ec971dfb10012b4dc0ad195eb3bb42d3bcc95c364b6f"
     },
     "windows": {
       "name": "Quriva-Windows-Setup.exe",
-      "size": 22066575,
-      "sha256": "df2bdfb233725b08ce5c662678baba741d1b0e535c45409ab2cf80ccdab4e0b2"
+      "size": 22078492,
+      "sha256": "457e06a24328bd96d3ff0b6862f93e0fe4704f0865a497cbf908d674668cf73c"
     }
   }
 }
